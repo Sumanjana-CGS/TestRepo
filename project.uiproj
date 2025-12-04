@@ -1,0 +1,6 @@
+{
+  "Name": "Testing Integration Services",
+  "ProjectType": "Process",
+  "Description": "This is a sample process ot create and test the integration Services",
+  "MainFile": "Test Integration Serices.xaml"
+}
